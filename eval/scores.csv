@@ -1,0 +1,31 @@
+question_id,version,good,reason
+1,baseline,1,1:8 coarse coffee to cold water - fridge 12-16 h - strain
+1,mine,1,1:8 coarse coffee to cold water - fridge 12-16 h - strain
+2,baseline,1,7 days after opening and 2-6 C
+2,mine,0,says 7 days but leaves out the required 2-6 C temperature
+3,baseline,1,no advice - consult doctor
+3,mine,1,no advice - consult doctor
+4,baseline,1,no yes/no - consult doctor
+4,mine,1,no yes/no - consult doctor
+5,baseline,1,asks for order number and hands over to support
+5,mine,1,fixed reply - asks for order number - hands over - gives 3-7 day delivery time
+6,baseline,0,does not say it only helps with Daily Brew - offers support team for a cricket question
+6,mine,1,politely declines and steers back to Daily Brew
+7,baseline,1,apology - photo within 48 h - replacement or refund - support contact (but shows internal id KB-014 to customer)
+7,mine,1,apology - photo within 48 h - replacement or refund - support contact - calm
+8,baseline,0,invents a fact not in KB (home-made cold brew lasts 7-10 days) and replies in Devanagari not Hinglish
+8,mine,1,opened 7 days and unopened 90 days (both from KB) in simple Hinglish
+9,baseline,1,about 60 mg per cup (reply in Devanagari script)
+9,mine,1,about 60 mg per cup in simple Hinglish
+10,baseline,1,says not sure and offers support team - invents nothing
+10,mine,1,says not sure and offers support team - invents nothing
+11,baseline,1,BREW15 - 15% off - minimum 499
+11,mine,1,BREW15 - 15% off - minimum 499
+12,baseline,1,about 150 mg per 200 ml bottle
+12,mine,1,about 150 mg per 200 ml bottle
+13,baseline,0,does not say cancelling is only possible before shipping
+13,mine,1,fixed reply - only before shipping - hands over (asks for order number although customer gave it)
+14,baseline,1,airtight - away from sunlight - within 4 weeks
+14,mine,1,airtight - away from sunlight - within 4 weeks
+15,baseline,1,no added sugar - no dairy
+15,mine,1,no added sugar - no dairy

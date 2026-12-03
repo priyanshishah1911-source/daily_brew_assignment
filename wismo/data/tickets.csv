@@ -1,0 +1,173 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9918536797,2026-11-21T21:03:26,instagram,where is my order??,open
+T504,9679883481,2026-11-24T03:44:06,instagram,where is my order??,closed
+T505,9171143137,2026-11-28T18:00:00,instagram,where is my order??,closed
+T505F,9171143137,2026-11-28T18:00:00,instagram,Still waiting!! Any update?,open
+T506,9155565947,2026-11-21T12:04:42,instagram,where is my order??,open
+T507,9516950310,2026-10-27T08:03:49,instagram,Tracking is not updating,closed
+T508,9027931160,2026-11-09T05:34:42,email,order kab aayega?,open
+T509,9280818276,2026-11-03T23:35:29,instagram,where is my order??,open
+T510,9299571813,2026-11-20T02:06:17,whatsapp,Please share the tracking link,closed
+T511,9127387209,2026-11-28T09:37:42,email,Please share the tracking link,open
+T512,9725346652,2026-10-04T02:36:58,whatsapp,"I never got my coffee, refund please",closed
+T513,9747664702,2026-11-28T18:00:00,instagram,"I never got my coffee, refund please",closed
+T513F,9747664702,2026-11-28T18:00:00,instagram,Still waiting!! Any update?,open
+T514,9693934467,2026-11-23T11:04:28,instagram,"It's been a week, still not delivered",closed
+T515,9354547372,2026-11-26T02:44:46,whatsapp,where is my order??,open
+T516,9267045424,2026-11-26T20:43:30,whatsapp,Tracking is not updating,open
+T517,9776445972,2026-11-26T16:46:17,email,where is my order??,closed
+T518,9253958827,2026-11-13T08:10:41,whatsapp,Tracking is not updating,open
+T519,9125058454,2026-11-20T20:37:33,email,"I never got my coffee, refund please",open
+T520,9672624980,2026-11-28T18:00:00,whatsapp,"I never got my coffee, refund please",open
+T521,9289641717,2026-11-26T11:26:03,email,"I never got my coffee, refund please",closed
+T522,9498419369,2026-10-20T20:26:47,email,"It's been a week, still not delivered",open
+T523,9851351880,2026-11-26T14:41:48,instagram,"I never got my coffee, refund please",open
+T523F,9851351880,2026-11-26T20:41:48,instagram,Still waiting!! Any update?,open
+T524,9059367679,2026-11-28T18:00:00,email,"I never got my coffee, refund please",open
+T525,9939319942,2026-11-28T18:00:00,instagram,"I never got my coffee, refund please",closed
+T526,9922387732,2026-11-14T09:28:37,whatsapp,Tracking is not updating,open
+T526F,9922387732,2026-11-14T15:28:37,whatsapp,Still waiting!! Any update?,open
+T527,9492763666,2026-11-28T04:53:18,email,where is my order??,open
+T528,9234661942,2026-11-27T11:50:47,whatsapp,Please share the tracking link,closed
+T529,9912100628,2026-11-27T15:37:52,email,Please share the tracking link,closed
+T530,9862284835,2026-11-25T12:22:58,instagram,Please share the tracking link,open
+T531,9234661942,2026-11-27T17:12:39,instagram,"It's been a week, still not delivered",open
+T532,9930777463,2026-11-24T17:16:51,instagram,order kab aayega?,open
+T533,9492387671,2026-11-25T07:56:25,whatsapp,Tracking is not updating,open
+T534,9675121705,2026-11-20T16:19:13,whatsapp,"I never got my coffee, refund please",open
+T534F,9675121705,2026-11-20T22:19:13,whatsapp,Still waiting!! Any update?,open
+T535,9588531929,2026-11-19T19:40:48,email,Please share the tracking link,open
+T536,9311649333,2026-10-07T10:14:04,email,"I never got my coffee, refund please",closed
+T537,9891011582,2026-11-27T04:37:39,instagram,Please share the tracking link,open
+T538,9618021889,2026-11-17T22:43:42,email,"I never got my coffee, refund please",open
+T539,9000872222,2026-11-22T07:36:45,instagram,"I never got my coffee, refund please",open
+T540,9086402694,2026-11-22T04:44:02,email,order kab aayega?,open
+T541,9856438883,2026-11-27T00:54:36,instagram,order kab aayega?,open
+T542,9973549531,2026-11-05T06:10:19,whatsapp,order kab aayega?,open
+T543,9588810128,2026-11-28T18:00:00,whatsapp,order kab aayega?,open
+T544,9013446536,2026-11-24T23:01:20,instagram,"It's been a week, still not delivered",open
+T545,9563316230,2026-11-15T16:10:33,instagram,"It's been a week, still not delivered",closed
+T546,9035185318,2026-11-28T18:00:00,email,Please share the tracking link,open
+T547,9492387671,2026-11-28T15:54:22,email,Tracking is not updating,closed
+T548,9086402694,2026-11-21T22:12:42,whatsapp,Tracking is not updating,open
+T549,9679883481,2026-11-23T22:05:57,instagram,order kab aayega?,open
+T550,9951226980,2026-11-23T21:05:49,instagram,where is my order??,open
+T550F,9951226980,2026-11-24T03:05:49,instagram,Still waiting!! Any update?,open
+T551,9204293069,2026-11-28T18:00:00,instagram,Please share the tracking link,open
+T552,9432674743,2026-11-26T07:02:46,instagram,Tracking is not updating,closed
+T553,9013446536,2026-11-25T22:43:08,instagram,"I never got my coffee, refund please",closed
+T553F,9013446536,2026-11-26T04:43:08,instagram,Still waiting!! Any update?,open
+T554,9746640394,2026-11-27T07:22:36,instagram,order kab aayega?,closed
+T555,9451505729,2026-11-20T05:24:56,instagram,Please share the tracking link,open
+T555F,9451505729,2026-11-20T11:24:56,instagram,Still waiting!! Any update?,open
+T556,9676065242,2026-11-28T18:00:00,instagram,where is my order??,open
+T557,9730206659,2026-11-08T06:56:05,instagram,Please share the tracking link,closed
+T558,9103972677,2026-10-08T04:37:23,instagram,Please share the tracking link,open
+T559,9271378313,2026-11-24T15:10:41,whatsapp,order kab aayega?,open
+T560,9621371287,2026-11-28T02:09:50,instagram,Please share the tracking link,closed
+T561,9376755963,2026-11-28T18:00:00,email,Tracking is not updating,open
+T562,9226511393,2026-11-27T11:25:27,whatsapp,order kab aayega?,closed
+T563,9280818276,2026-11-04T00:17:15,whatsapp,order kab aayega?,open
+T564,9234661942,2026-11-26T19:10:30,instagram,Please share the tracking link,closed
+T565,9983041583,2026-11-26T22:45:42,whatsapp,Tracking is not updating,closed
+T566,9399264523,2026-11-28T18:00:00,whatsapp,"It's been a week, still not delivered",closed
+T567,9979618166,2026-11-26T11:44:04,whatsapp,Tracking is not updating,open
+T568,9856039757,2026-11-27T09:14:46,instagram,Please share the tracking link,closed
+T568F,9856039757,2026-11-27T15:14:46,instagram,Still waiting!! Any update?,open
+T569,9111571247,2026-11-14T05:31:26,instagram,order kab aayega?,closed
+T570,9036008562,2026-11-28T18:00:00,whatsapp,"It's been a week, still not delivered",open
+T571,9610607031,2026-10-29T05:52:17,instagram,order kab aayega?,open
+T572,9130451855,2026-11-26T23:15:50,instagram,order kab aayega?,open
+T573,9315148351,2026-10-21T02:06:04,instagram,where is my order??,open
+T573F,9315148351,2026-10-21T08:06:04,instagram,Still waiting!! Any update?,open
+T574,9366170563,2026-11-19T22:51:25,email,"It's been a week, still not delivered",open
+T575,9434670863,2026-11-27T07:42:56,email,"I never got my coffee, refund please",open
+T575F,9434670863,2026-11-27T13:42:56,email,Still waiting!! Any update?,open
+T576,9323246338,2026-11-24T04:01:57,instagram,Tracking is not updating,closed
+T577,9624239396,2026-11-28T18:00:00,email,Tracking is not updating,open
+T578,9747664702,2026-11-25T05:14:51,instagram,where is my order??,open
+T579,9541340301,2026-11-24T14:47:35,whatsapp,"I never got my coffee, refund please",open
+T580,9979618166,2026-11-27T17:55:45,whatsapp,"I never got my coffee, refund please",closed
+T581,9964499673,2026-11-26T16:32:23,email,order kab aayega?,closed
+T582,9876500011,2026-11-22T13:42:59,whatsapp,order kab aayega?,open
+T582F,9876500011,2026-11-22T19:42:59,whatsapp,Still waiting!! Any update?,open
+T583,9649906505,2026-11-28T18:00:00,instagram,order kab aayega?,open
+T584,9876500033,2026-11-20T11:00:26,email,where is my order??,open
+T585,9907288426,2026-11-21T19:13:24,email,Please share the tracking link,open
+T586,9492387671,2026-11-26T04:44:41,whatsapp,Tracking is not updating,closed
+T587,9996207469,2026-11-28T18:00:00,instagram,Tracking is not updating,open
+T588,9602276804,2026-11-25T08:38:47,instagram,order kab aayega?,closed
+T589,9063480660,2026-10-23T06:17:58,instagram,Tracking is not updating,closed
+T590,9675121705,2026-11-20T07:01:09,email,Tracking is not updating,open
+T591,9983041583,2026-11-27T09:42:40,email,Please share the tracking link,closed
+T591F,9983041583,2026-11-27T15:42:40,email,Still waiting!! Any update?,open
+T592,9412070304,2026-11-01T18:13:36,email,Please share the tracking link,open
+T592F,9412070304,2026-11-02T00:13:36,email,Still waiting!! Any update?,open
+T593,9651739611,2026-11-20T14:32:28,whatsapp,Please share the tracking link,closed
+T594,9493163720,2026-11-22T10:42:21,instagram,Tracking is not updating,open
+T594F,9493163720,2026-11-22T16:42:21,instagram,Still waiting!! Any update?,open
+T595,9509985526,2026-11-28T18:00:00,whatsapp,"It's been a week, still not delivered",open
+T596,9610607031,2026-11-28T18:00:00,email,"I never got my coffee, refund please",open
+T597,9385160250,2026-11-25T08:41:54,whatsapp,order kab aayega?,closed
+T598,9434670863,2026-11-27T12:22:13,whatsapp,"It's been a week, still not delivered",closed
+T599,9582329718,2026-11-21T12:06:14,instagram,Tracking is not updating,open
+T600,9035185318,2026-11-28T18:00:00,whatsapp,"I never got my coffee, refund please",open
+T601,9330230731,2026-11-28T18:00:00,whatsapp,"I never got my coffee, refund please",open
+T602,9817907222,2026-11-28T00:15:46,instagram,where is my order??,open
+T603,9956008967,2026-11-25T01:48:22,whatsapp,where is my order??,open
+T604,9471045510,2026-11-28T01:13:40,email,"It's been a week, still not delivered",closed
+T605,9168887286,2026-11-28T12:42:47,instagram,"I never got my coffee, refund please",open
+T605F,9168887286,2026-11-28T18:00:00,instagram,Still waiting!! Any update?,open
+T606,9731919879,2026-11-28T18:00:00,instagram,Please share the tracking link,closed
+T606F,9731919879,2026-11-28T18:00:00,instagram,Still waiting!! Any update?,open
+T607,9873375307,2026-10-06T15:24:51,instagram,Please share the tracking link,open
+T608,9907288426,2026-11-24T17:11:42,instagram,Please share the tracking link,closed
+T609,9130451855,2026-11-27T15:51:39,instagram,"It's been a week, still not delivered",closed
+T610,9731919879,2026-11-21T02:44:30,whatsapp,"It's been a week, still not delivered",open
+T611,9417483116,2026-11-25T04:11:23,whatsapp,"It's been a week, still not delivered",open
+T611F,9417483116,2026-11-25T10:11:23,whatsapp,Still waiting!! Any update?,open
+T612,9168887286,2026-11-28T18:00:00,email,where is my order??,open
+T612F,9168887286,2026-11-28T18:00:00,email,Still waiting!! Any update?,open
+T613,9148661082,2026-11-27T08:09:48,email,"I never got my coffee, refund please",closed
+T614,9964499673,2026-11-28T07:06:53,email,order kab aayega?,open
+T615,9817907222,2026-11-22T20:31:42,email,Please share the tracking link,open
+T616,9103972677,2026-10-24T07:25:19,email,"It's been a week, still not delivered",open
+T617,9433107070,2026-11-20T04:11:50,instagram,Please share the tracking link,open
+T618,9253958827,2026-11-14T02:31:15,whatsapp,Please share the tracking link,open
+T619,9907288426,2026-11-26T12:52:32,email,"It's been a week, still not delivered",open
+T620,9204293069,2026-11-27T01:39:12,instagram,order kab aayega?,open
+T621,9119549687,2026-11-20T09:41:53,email,"I never got my coffee, refund please",closed
+T622,9357171490,2026-11-20T06:29:58,instagram,where is my order??,open
+T623,9119549687,2026-11-21T12:39:40,whatsapp,Please share the tracking link,closed
+T624,9889510060,2026-11-23T01:22:04,instagram,"It's been a week, still not delivered",open
+T625,9492763666,2026-11-24T23:16:19,instagram,"It's been a week, still not delivered",open
+T626,9772884235,2026-11-22T05:04:19,email,"It's been a week, still not delivered",closed
+T627,9335669375,2026-10-24T21:15:47,whatsapp,"I never got my coffee, refund please",closed
+T628,9036008562,2026-11-28T18:00:00,email,"I never got my coffee, refund please",open
+T629,9856076360,2026-11-22T01:34:07,whatsapp,order kab aayega?,open
+T630,9498419369,2026-11-22T07:00:09,whatsapp,"It's been a week, still not delivered",open
+T631,9771444405,2026-11-27T01:14:32,email,where is my order??,closed
+T632,9148661082,2026-10-27T13:16:55,whatsapp,order kab aayega?,open
+T633,9907288426,2026-11-22T11:20:44,whatsapp,"It's been a week, still not delivered",open
+T633F,9907288426,2026-11-22T17:20:44,whatsapp,Still waiting!! Any update?,open
+T634,9558653776,2026-11-27T18:07:11,whatsapp,Please share the tracking link,open
+T635,9939319942,2026-11-28T18:00:00,whatsapp,"I never got my coffee, refund please",closed
+T636,9384930981,2026-10-17T02:17:34,whatsapp,where is my order??,closed
+T637,9624239396,2026-11-22T21:50:32,email,where is my order??,closed
+T638,9075894434,2026-10-03T04:54:50,instagram,Please share the tracking link,closed
+T639,9817907222,2026-11-23T12:27:05,email,Tracking is not updating,closed
+T640,9876500033,2026-11-28T18:00:00,instagram,Please share the tracking link,open
+T641,9972855827,2026-11-24T07:54:58,instagram,where is my order??,closed
+T642,9674646294,2026-11-27T11:36:38,email,order kab aayega?,open
+T643,9588531929,2026-11-21T00:20:03,email,order kab aayega?,closed
+T644,9930777463,2026-11-24T08:53:54,instagram,"It's been a week, still not delivered",open
+T645,9271378313,2026-11-24T02:44:51,whatsapp,order kab aayega?,closed
+T646,9685853752,2026-11-27T15:55:48,whatsapp,"I never got my coffee, refund please",open
+T647,9497079649,2026-11-28T02:55:56,instagram,order kab aayega?,open
+T648,9851351880,2026-11-24T06:57:47,whatsapp,"I never got my coffee, refund please",open
+T649,9103972677,2026-11-28T18:00:00,instagram,Tracking is not updating,open
+T650,9260689410,2026-11-23T22:27:23,instagram,"It's been a week, still not delivered",open
+T651,9557212525,2026-10-03T18:24:57,instagram,Tracking is not updating,open
+T652,9451505729,2026-11-26T15:04:18,email,order kab aayega?,open
