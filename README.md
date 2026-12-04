@@ -4,7 +4,7 @@ Take-home assignment. **Part B:** I made the Brew Buddy assistant cheaper and me
 baseline on 15 test questions. **Part C:** a small web tool that helps the support team answer
 "Where is my order?" messages.
 
-Video walkthrough: _add Loom link here_
+Video walkthrough:https://www.loom.com/share/3d9e0cefa6fa48c1ae3861b71754edc5
 
 ## Results (Part B)
 
